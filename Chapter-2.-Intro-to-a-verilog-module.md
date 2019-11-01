@@ -38,5 +38,17 @@ As a best practice, WebFPGA examples will always capitalize the signals which wi
 
 ### assign statement
 
-In our block diagram for a module, the center had a cloud of "digital logic stuff". In our module our "stuff" is just the **`assign`** statement. The keyword **`assign`** is used to assign a signal to some digital logic. This logic must be combinational only. So what is combinational logic?
-Combinational logic is a boolean circuit which the results are only dependent on the current inputs. This boils down to not time dependent circuits such as latches, and flip flips which have a clock associated with them. Clock associated logic is refereed to as sequential logic, or time-dependent logic. Combinatorial is sometimes used to mean the same as combinational. See the wiki for more details [Combinational logic wki](https://en.wikipedia.org/wiki/Combinational_logic).
+In our block diagram for a module, the center had a cloud of "digital logic stuff". In our module our "stuff" is just the **`assign`** statement. The keyword **`assign`** is used to assign a signal to some digital logic. This logic must be combinational only. So what is combinational logic?  
+Combinational logic is a boolean circuit which the results are only dependent on the current inputs. This boils down to not time dependent circuits such as latches, and flip flips which have a clock associated with them. So we can use the boolean operators like, `and, or, xor,`  and `not` to create our logic.  Clock associated logic is refereed to as sequential logic, or time-dependent logic. Combinatorial is sometimes used to mean the same as combinational. See the wiki for more details [Combinational logic wki](https://en.wikipedia.org/wiki/Combinational_logic).
+
+```verilog
+assign WF_LED = WF_BUTTON;
+```
+Our **`assign`** statement takes the present state of the **`WF_BUTTON`** and connects that signal without modification to the **`WF_LED`** output signals. This becomes just a wire! Not a really good use of an FPGA device.  
+Let us add some logic to the equation. Change the assignment as shown below. 
+
+```verilog
+assign WF_LED = ~WF_BUTTON;
+```
+
+The results will show the LED is lite until the button is pushed. We added the**`not`** logic operator, **`~`**. 
