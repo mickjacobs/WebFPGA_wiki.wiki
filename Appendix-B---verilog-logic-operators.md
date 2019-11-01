@@ -1,3 +1,3 @@
 # Verilog Logic Operators
 
-[Verilog Logic Operator](https://forum.webfpga.io/u/robr/activity)
+[Verilog Logic Operator](https://class.ece.uw.edu/cadta/verilog/operators.html)
