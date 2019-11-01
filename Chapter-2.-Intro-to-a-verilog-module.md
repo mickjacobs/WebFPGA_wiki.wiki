@@ -36,3 +36,6 @@ After the name is the IO list for the module. These IOs are called signals. Here
 
 As a best practice, WebFPGA examples will always capitalize the signals which will be IOs on the FPGA device. This helps the reviewer understand which signals will become external IOs. Also every dedicated external IO on ShastaPlus will have the prefix **`WF_`**. See ShastaPlus board pinout in Appendix A, for the dedicated signals.
 
+### assign statement
+
+
