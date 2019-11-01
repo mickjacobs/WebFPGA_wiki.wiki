@@ -38,4 +38,5 @@ As a best practice, WebFPGA examples will always capitalize the signals which wi
 
 ### assign statement
 
-
+In our block diagram for a module, the center had a cloud of "digital logic stuff". In our module our "stuff" is just the **`assign`** statement. The keyword assign is used to assign a signal to some digital logic. This logic must be combinational only. So what is combinational logic?
+Combinational logic is a boolean circuit which the results are only dependent on the current inputs. This boils down to not time dependent circuits such as latches, and flip flips which have a clock associated with them. Clock associated logic is refereed to as sequential logic, or time-dependent logic. Combinatorial is sometimes used to mean the same as combinational. See the wiki for more details [Combinational logic wki](https://en.wikipedia.org/wiki/Combinational_logic).
