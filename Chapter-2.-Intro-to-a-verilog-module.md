@@ -6,8 +6,6 @@ A module defines an input and output list, and some digital logic stuff.
 
 ![](https://github.com/mickjacobs/WebFPGA_wiki/blob/master/diagrams/module.png)
 
-
-
 For our first WebFPGA verilog module we will connect the ShastaPlus FPGA board's push button switch to the user yellow LED. This is likely the most simplest verilog module there is. It is assumed you have already tried out your WebFPGA ShastaPlus board with the website, if not see the quick start guide.
 
 Here is a diagram of the module we will create.
