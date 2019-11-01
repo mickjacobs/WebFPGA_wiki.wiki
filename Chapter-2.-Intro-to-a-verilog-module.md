@@ -24,7 +24,7 @@ endmodule
 ```
 
 After typing in the module go ahead and run synthesis and flash the bitstream onto the ShastaPlus.
-If every went well then pushing the white button will turn on the yellow LED.
+If everything went well then pushing the white button on ShastaPlus will turn on the yellow LED.
 
 If your having an syntax error issues, pay attention to the semi-colons in the above verilog code.
 
