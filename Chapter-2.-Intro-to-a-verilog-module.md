@@ -31,7 +31,7 @@ If your having an syntax error issues, pay attention to the semi-colons in the a
 ### module syntax
 
 Modules are defined with the keyword **`module`**, and ended with the keyword **`endmodule`**. Note that there isn't a **`;`** after the **`endmodule`**.
-The name of the module follows the **module** keyword. WebFPGA 1.0 uses **`fpga_top`** for all the top level module names. This helps tell the IDE which module is the top most module. This isn't a verilog requirement, however its a best practice to use the word  **`top`** in the top most module.
+The name of the module follows the **`module`** keyword. WebFPGA 1.0 uses **`fpga_top`** for all the top level module names. This helps tell the IDE which module is the top most module. This isn't a verilog requirement, however its a best practice to use the word  **`top`** in the top most module.
 After the name is the IO list for the module. These IOs are called signals. Here you list each signal and the direction associated with the signal. The direction reference point is the module, so **`WF_LED`** signal is an output of the module. Also since this in the top most module, **`WF_LED`** is also an output for the FPGA device on the ShastaPlus board. 
 
 As a best practice, WebFPGA examples will always capitalize the signals which will be IOs on the FPGA device. This helps the reviewer understand which signals will become external IOs. Also every dedicated external IO on ShastaPlus will have the prefix **`WF_`**. See ShastaPlus board pinout in Appendix A, for the dedicated signals.
