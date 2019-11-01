@@ -12,6 +12,8 @@ For our first WebFPGA verilog module we will connect the ShastaPlus FPGA board's
 
 Here is a diagram of the module we will create.
 
+![](https://github.com/mickjacobs/WebFPGA_wiki/blob/master/diagrams/module_button_led.png)
+
 
 Using the verilog code window on WebFPGA site, enter the following.
 
