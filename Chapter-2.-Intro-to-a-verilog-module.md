@@ -51,4 +51,4 @@ Let us add some logic to the equation. Change the assignment as shown below.
 assign WF_LED = ~WF_BUTTON;
 ```
 
-The results will show the LED is lite until the button is pushed. We added the**`not`** logic operator, **`~`**. 
+The results will show the LED is lite until the button is pushed. We added the **`not`** logic operator, **`~`**. 
