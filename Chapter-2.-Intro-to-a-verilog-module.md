@@ -52,3 +52,6 @@ assign WF_LED = ~WF_BUTTON;
 ```
 
 The results will show the LED is lite until the button is pushed. We added the **`not`** logic operator, **`~`**. 
+What we have done is invert the **`WF_BUTTON`** signal and connected that results to **`WF_LED`** signal.
+
+In summary we have created one of the most simple verilog module there is. Not very fancy but did cover the**`module/endmodule`** and **`assign`** keywords.  In the next chapter will go over other forms of the module keyword. Verilog has evolved over nearly 35 years. Unfortunately examples found on the internet don't automatically update to the most recent methods. This can cause confusion for the beginner looking to learn verilog.
