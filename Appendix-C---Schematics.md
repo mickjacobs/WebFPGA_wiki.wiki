@@ -11,5 +11,5 @@
 ![](https://github.com/mickjacobs/WebFPGA_wiki/blob/master/schematics/blue_4x7seg_300.png)
 
 # RGB 8x8 Dot Matrix Display  (sku CAS-2131)
-
+https://github.com/mickjacobs/WebFPGA_wiki/blob/master/device_photos/RGB_300.png
 ![](https://github.com/mickjacobs/WebFPGA_wiki/blob/master/schematics/RGB_8x8_300.png)
