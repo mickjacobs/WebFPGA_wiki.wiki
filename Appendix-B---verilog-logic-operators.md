@@ -1,3 +1,2 @@
 # Verilog Logic Operators
-
-[Verilog Logic Operator](https://class.ece.uw.edu/cadta/verilog/operators.html)
+![](https://github.com/mickjacobs/WebFPGA_wiki/blob/master/diagrams/verilog_operators.png)
