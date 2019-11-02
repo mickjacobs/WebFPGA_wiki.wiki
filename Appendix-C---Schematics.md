@@ -4,3 +4,5 @@
 
 ![](https://github.com/mickjacobs/WebFPGA_wiki/blob/master/schematics/ShastaPlus_300.png)
 # Blue 4 digit Seven Segment Display (sku CAS-2111)
+
+![](https://github.com/mickjacobs/WebFPGA_wiki/blob/master/schematics/blue_4x7seg_300.png)
